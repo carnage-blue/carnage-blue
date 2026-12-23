@@ -1,19 +1,140 @@
-# Neloy
-# 💫 About Me:
-🔭 I'm currently working on Stdio BD and managing digital projects.<br>🥂 I'm looking to collaborate on business and technology projects.<br>🤝 I'm looking for help with client acquisition and business growth.<br>🌱 I'm currently learning business strategy, project management, and software development.<br>💬 Ask me about business development, team management, client communication, and digital solutions.<br>⚡ Fun fact: I focus on building businesses and turning ideas into real-world solutions.
+<!-- ANIMATED HEADER -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081C3A,50:1E5EFF,100:081C3A&height=200&section=header&text=MARUF%20HOSSAIN%20NELOY&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Business%20%7C%20Technology%20%7C%20Innovation&descAlignY=58&descSize=16" width="100%"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1Cc4iE8Y6g/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/maruf-hossain-neloy-79a8232b1?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:marufhossainneloy@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E5EFF&center=true&vCenter=true&width=600&lines=Business+Development+Enthusiast;Project+Manager+%7C+Team+Leader;Building+Digital+Solutions+at+Stdio+BD;Turning+Ideas+Into+Reality" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=carnage-blue&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=carnage-blue&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=carnage-blue&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=carnage-blue&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+I'm **Maruf Hossain Neloy**, a CSE student, business enthusiast, and project manager passionate about building businesses and technology-driven solutions.
+
+- 🚀 Managing digital projects at **Stdio BD**.
+- 💼 Interested in Business Development & Entrepreneurship.
+- 🤝 Open to business collaborations and technology partnerships.
+- 🧠 Exploring Business Strategy, Project Management & Software Development.
+- 👥 Passionate about Team Leadership and Client Communication.
+- 🎯 Focused on transforming ideas into practical digital solutions.
+
+**My Philosophy:** Build meaningful things, solve real problems, and create lasting value.
+
+---
+
+## 🚀 What I Do
+
+| Area | Focus |
+|---|---|
+| 💼 Business | Business Development & Strategy |
+| 📊 Management | Project & Team Management |
+| 🤝 Communication | Client Acquisition & Relationship Building |
+| 💻 Technology | Software & Digital Solutions |
+| 🌱 Learning | Programming & Software Development |
+
+---
+
+## 🏢 Current Organization
+
+<div align="center">
+
+### STUDIO BD
+
+**Building Digital Presence That Works**
+
+IT Company | Digital Solutions | Technology
+
+🌐 https://www.stdiobd.com
+
+</div>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+**Database & Development**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+**Tools & Platforms**
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🩸 Drops of Life | Blood Donation Management System |
+| 🧭 PathFinder | Career & Skill Recommendation System |
+| 🐄 DailyVet | AI-powered Animal Healthcare Platform |
+| 💻 OS Project | Expense Management Using Bash |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=carnage-blue&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=carnage-blue&theme=tokyonight&hide_border=true" />
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carnage-blue&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.facebook.com/share/1Cc4iE8Y6g/">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/maruf-hossain-neloy-79a8232b1/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:marufhossainneloy@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.stdiobd.com">
+<img src="https://img.shields.io/badge/Stdio_BD-081C3A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Ideas are easy. Execution makes the difference."
+
+<img src="https://komarev.com/ghpvc/?username=carnage-blue&style=for-the-badge&color=1E5EFF&label=PROFILE+VIEWS" />
+
+<br/>
+
+**Thanks for visiting my profile! Let's build something meaningful together. 🚀**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081C3A,50:1E5EFF,100:081C3A&height=100&section=footer" width="100%"/>
