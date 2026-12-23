@@ -91,9 +91,9 @@ IT Company | Digital Solutions | Technology
 
 <div align="center">
 
-<img width="35%" src="https://github-readme-stats.vercel.app/api?username=carnage-blue&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api?username=carnage-blue&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="35%" src="https://streak-stats.demolab.com?user=carnage-blue&theme=tokyonight&hide_border=true" />
+<img width="40%" src="https://streak-stats.demolab.com?user=carnage-blue&theme=tokyonight&hide_border=true" />
 
 <img width="35%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carnage-blue&layout=compact&theme=tokyonight&hide_border=true" />
 
